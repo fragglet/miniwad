@@ -725,3 +725,9 @@ TEKWALL4    		128	128
 TEKWALL5    		128	128
 *	WALL24_1    	-120	-8
 ;End
+
+; "Sign" texture that appears in all the levels.
+DLEVSIGN               128     128
+*      AG128_2         0       70
+*      AG128_2         64      70
+*      DLEVSIGN        0       0
