@@ -20,6 +20,11 @@ white_graphics.update({
 	'cwilv%02d' % i: '%d' % (i + 1) for i in range(32)
 })
 
+white_graphics.update({
+	'wilv%d%d' % (e, m): 'E%dM%d' % (e + 1, m + 1)
+	for e in range(4) for m in range(9)
+})
+
 red_graphics = {
 	'm_disopt': '',
 	'm_episod': 'Episode:',
